@@ -1,0 +1,29 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+body {
+background-color: darkred;
+}
+.input-box {
+    background: white;
+    width: 90%;
+    border-radius: 5px;
+    max-width: 500px;
+    padding: 10px 20px;
+    margin: 300px auto;
+    display: flex;
+    align-items: center;
+}
+.input-box input {
+    width: 100%;
+    border: 0;
+    padding: 10px 0;
+    outline: 0;
+    font-size: 24px;
+
+}
+.input-box img {
+    width: 55px;
+    cursor: pointer;
+}
